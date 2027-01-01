@@ -1,0 +1,88 @@
+name: Build Android APKs (Store + Admin)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/build-apks.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build-store:
+    name: Build Shopper APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Build shopper APK
+        working-directory: android/sumra-store-app
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../../sumra-store.apk
+          ls -lh ../../sumra-store.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sumra-store-apk
+          path: sumra-store.apk
+
+  build-admin:
+    name: Build Admin APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Build admin APK
+        working-directory: android/sumra-admin-app
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../../sumra-admin.apk
+          ls -lh ../../sumra-admin.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sumra-admin-apk
+          path: sumra-admin.apk
+
+  release:
+    name: Publish GitHub Release with both APKs
+    needs: [build-store, build-admin]
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: apks
+      - name: Create or update release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-apks
+          name: "Sumra Android APKs (Store + Admin)"
+          body: |
+            ## سُمرة — تطبيقات أندرويد
+
+            - **sumra-store.apk** — تطبيق المتسوقين (`me.hmdevelop.sumrastore`) يفتح https://hmdevelop.me/sumra-store/
+            - **sumra-admin.apk** — تطبيق الإدارة (`me.hmdevelop.sumraadmin`) يفتح https://hmdevelop.me/sumra-store/admin/login
+
+            > ملاحظة: GitHub Pages ثابت (static)، فرابط الإدارة يعيد 404 حاليًا حتى يُنشر خادم حقيقي للمتجر (API + قاعدة بيانات). تطبيق الإدارة مهيأ ويعمل فور نشر الخادم.
+            >
+            > ملفات APK موقعة بمفتاح debug — مناسبة للتثبيت المباشر والتجربة.
+          files: |
+            apks/sumra-store-apk/sumra-store.apk
+            apks/sumra-admin-apk/sumra-admin.apk
