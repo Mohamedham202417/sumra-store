@@ -1,0 +1,29 @@
+4:"$Sreact.fragment"
+5:I[7121,[],""]
+6:I[4581,[],""]
+b:I[484,[],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[484,[],"$e"]
+11:"MetadataBoundary"
+12:I[484,[],"$11"]
+7:X
+9:[["children",{"s":"__PAGE__","d":{"r":["$","$4","c",{"children":["$La",null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"shipping","s":[]},"d":{"r":["$","$4","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+3:[["children",{"s":"pages","d":{"r":["$","$4","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+2:[["children",{"s":"(store)","h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"d":{"r":null,"p":true,"v":null},"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Lf","24Aqwt3-8jZoMTqXoH-zKv",{"children":"$L10"}],["$","$L12","24Aqwt3-8jZoMTqXoH-zKm",{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}]]}],"p":false,"v":null}}}
+7:C
+a:["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"page-head","children":[["$","nav",null,{"className":"breadcrumbs !pt-0","aria-label":"Breadcrumb","children":["$L14",["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"children":"Ø§Ù„ØªÙˆØµÙŠÙ„ ÙˆØ§Ù„Ø§Ø³ØªÙ„Ø§Ù…"}]]}],["$","p",null,{"className":"eyebrow","children":"Help"}],["$","h1",null,{"className":"page-title","children":"Shipping & delivery"}],["$","p",null,{"className":"lead max-w-2xl","children":"This information is maintained by the store team. If you have a question, message us on WhatsApp and weâ€™ll be happy to help."}]]}],["$","article",null,{"className":"prose-page","children":[["$","div",null,{"className":"prose-body","children":[["$","p","0",{"className":"prose-lead","children":"We roast and grind orders on Sundays and Mondays, then hand them to the courier within 24 hours of roasting. Delivery usually takes 2â€“4 business days in major cities."}],["$","p","1",{"className":"$undefined","children":"Delivery is free on orders of SAR 200 or more. Smaller orders are charged according to the destination city; the fee is shown before you place the order."}],["$","p","2",{"className":"$undefined","children":"Please check the package when it arrives. If an item is damaged, contact us within 24 hours and we will replace it at no cost."}]]}],["$","div",null,{"className":"mt-8 flex flex-wrap gap-3","children":["$L15","$L16"]}]]}]]}]
+17:"static/chunks/8500-9c4c5e05eb282513.js"
+18:"static/chunks/1930-bb1632cb7381dd8b.js"
+19:"static/chunks/app/%5Blocale%5D/(store)/pages/%5Bslug%5D/page-c32f49b748760e00.js"
+1a:I[6558,["8500","$17","1930","$18","5263","$19"],"default"]
+14:["$","$L1a",null,{"ref":"$undefined","href":"/en","locale":"$undefined","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"children":"Home"}]
+15:["$","$L1a",null,{"ref":"$undefined","href":"/en/shop","locale":"$undefined","localeCookie":"$14:props:localeCookie","className":"btn btn-primary","children":"Back to the shop"}]
+16:["$","$L1a",null,{"ref":"$undefined","href":"/en/track","locale":"$undefined","localeCookie":"$14:props:localeCookie","className":"btn btn-outline","children":"Track an order"}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+1b:I[6869,[],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Shipping & delivery | Sumra"}],["$","meta","1",{"name":"description","content":"Shipping & delivery â€” Sumra Roastery"}],["$","meta","2",{"name":"keywords","content":"specialty coffee,Saudi coffee,coffee beans,coffee roastery,Sumra"}],["$","meta","3",{"property":"og:title","content":"Sumra | Small-batch specialty coffee"}],["$","meta","4",{"property":"og:description","content":"Sumra is a specialty coffee roastery in Jeddah. Carefully selected beans, slow weekly batches, and thoughtful brewing tools delivered to your door."}],["$","meta","5",{"property":"og:site_name","content":"Sumra"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Sumra | Small-batch specialty coffee"}],["$","meta","10",{"name":"twitter:description","content":"Sumra is a specialty coffee roastery in Jeddah. Carefully selected beans, slow weekly batches, and thoughtful brewing tools delivered to your door."}],["$","link","11",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$L1b","12",{}]]

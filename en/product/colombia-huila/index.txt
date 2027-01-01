@@ -1,0 +1,15 @@
+6:"$Sreact.fragment"
+7:"ViewportBoundary"
+8:I[484,[],"$7"]
+a:"MetadataBoundary"
+b:I[484,[],"$a"]
+c:"$Sreact.suspense"
+5:[["children",{"s":"__PAGE__"}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"colombia-huila","s":[]},"c":"$Q5"}]]
+3:[["children",{"s":"product","c":"$Q4"}]]
+2:[["children",{"s":"(store)","c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$6","h",{"children":[null,["$","$L8","3g8DDs7it6P-xfN9CL1yvv",{"children":"$L9"}],["$","$Lb","3g8DDs7it6P-xfN9CL1yvm",{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$Ld"}]}],null]}]]}],"p":false,"v":null}}}
+9:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+e:I[6869,[],"IconMark"]
+d:[["$","title","0",{"children":"Colombia Huila | Sumra"}],["$","meta","1",{"name":"description","content":"Caramel · orange · cocoa — In the Andes, small farms care for their coffee like a home garden. A medium roast brings warm caramel, sweet orange and a hint of cocoa at "}],["$","meta","2",{"name":"keywords","content":"specialty coffee,Saudi coffee,coffee beans,coffee roastery,Sumra"}],["$","meta","3",{"property":"og:title","content":"Colombia Huila"}],["$","meta","4",{"property":"og:description","content":"Caramel · orange · cocoa"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Colombia Huila"}],["$","meta","8",{"name":"twitter:description","content":"Caramel · orange · cocoa"}],["$","link","9",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$Le","10",{}]]

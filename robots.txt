@@ -1,0 +1,12 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /en/admin
+Disallow: /api
+Disallow: /checkout
+Disallow: /en/checkout
+Disallow: /order
+Disallow: /en/order
+Disallow: /cart
+
+Sitemap: https://mohamedham202417.github.io/sumra-store/sitemap.xml

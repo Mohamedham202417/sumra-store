@@ -1,0 +1,15 @@
+6:"$Sreact.fragment"
+7:"ViewportBoundary"
+8:I[484,[],"$7"]
+a:"MetadataBoundary"
+b:I[484,[],"$a"]
+c:"$Sreact.suspense"
+5:[["children",{"s":"__PAGE__"}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"v60-dripper","s":[]},"c":"$Q5"}]]
+3:[["children",{"s":"product","c":"$Q4"}]]
+2:[["children",{"s":"(store)","c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$6","h",{"children":[null,["$","$L8","qY7SMC6DCXTPxeDygKcB1v",{"children":"$L9"}],["$","$Lb","qY7SMC6DCXTPxeDygKcB1m",{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$Ld"}]}],null]}]]}],"p":false,"v":null}}}
+9:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+e:I[6869,[],"IconMark"]
+d:[["$","title","0",{"children":"فلتر V60 زجاجي | سُمرة"}],["$","meta","1",{"name":"description","content":"زجاج مقاوم للحرارة · مقاس 02 — قطعة زجاج بسيطة تصنع فرقًا كبيرًا. أضلاعها الحلزونية تفتح المجال للهواء، وفتحتها الكبيرة تمنحك تحكمًا في سرعة التقطير. مقاس 02 يكفي لفنجانين"}],["$","meta","2",{"name":"keywords","content":"قهوة مختصة,قهوة سعودية,حبوب قهوة,محمصة سمرة,متجر قهوة"}],["$","meta","3",{"property":"og:title","content":"فلتر V60 زجاجي"}],["$","meta","4",{"property":"og:description","content":"زجاج مقاوم للحرارة · مقاس 02"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"فلتر V60 زجاجي"}],["$","meta","8",{"name":"twitter:description","content":"زجاج مقاوم للحرارة · مقاس 02"}],["$","link","9",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$Le","10",{}]]

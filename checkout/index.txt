@@ -1,0 +1,27 @@
+4:"$Sreact.fragment"
+5:I[7121,[],""]
+6:I[4581,[],""]
+a:I[484,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[484,[],"$d"]
+10:"MetadataBoundary"
+11:I[484,[],"$10"]
+7:X
+8:[["children",{"s":"__PAGE__","d":{"r":["$","$4","c",{"children":["$L9",null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"checkout","d":{"r":["$","$4","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+2:[["children",{"s":"(store)","h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"d":{"r":null,"p":true,"v":null},"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Le","ESPBmEODk55cFAuzMq2bWv",{"children":"$Lf"}],["$","$L11","ESPBmEODk55cFAuzMq2bWm",{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}]]}],"p":false,"v":null}}}
+13:"static/chunks/8500-9c4c5e05eb282513.js"
+14:"static/chunks/1930-bb1632cb7381dd8b.js"
+15:"static/chunks/6357-b5db1aaa175b1181.js"
+16:"static/chunks/5437-88509eb2490c0882.js"
+17:"static/chunks/app/%5Blocale%5D/(store)/checkout/page-3d96ff9875b50d6c.js"
+18:I[3206,["8500","$13","1930","$14","6357","$15","5437","$16","4931","$17"],"CheckoutForm"]
+7:C
+9:["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"page-head","children":[["$","p",null,{"className":"eyebrow","children":"Ø®Ø·ÙˆØ© Ø£Ø®ÙŠØ±Ø©"}],["$","h1",null,{"className":"page-title","children":"Ø¥ØªÙ…Ø§Ù… Ø§Ù„Ø·Ù„Ø¨"}],["$","p",null,{"className":"lead max-w-2xl","children":"Ø¹Ø¨Ù‘ÙŠ Ø¨ÙŠØ§Ù†Ø§ØªÙƒ ÙˆÙ†ÙˆØµÙ‘Ù„ Ø·Ù„Ø¨Ùƒ Ù„Ø¨Ø§Ø¨ Ø§Ù„Ø¨ÙŠØª. Ø§Ø¯ÙØ¹ Ø¹Ù†Ø¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…ØŒ Ø£Ùˆ Ø£Ø±Ø³Ù„ Ø§Ù„Ø·Ù„Ø¨ Ø¹Ø¨Ø± ÙˆØ§ØªØ³Ø§Ø¨ ÙˆÙ†ÙƒÙ…Ù‘Ù„ Ø§Ù„ØªØ£ÙƒÙŠØ¯ Ù…Ø¹Ùƒ Ù‡Ù†Ø§Ùƒ."}]]}],["$","$L18",null,{"areas":[{"name":"Ø§Ù„Ø±ÙŠØ§Ø¶","fee":2000},{"name":"Ø¬Ø¯Ø©","fee":2500},{"name":"Ù…ÙƒØ© Ø§Ù„Ù…ÙƒØ±Ù…Ø©","fee":2500},{"name":"Ø§Ù„Ø¯Ù…Ø§Ù… ÙˆØ§Ù„Ø®Ø¨Ø±","fee":3000},{"name":"Ø§Ù„Ù…Ø¯ÙŠÙ†Ø© Ø§Ù„Ù…Ù†ÙˆØ±Ø©","fee":3000},{"name":"Ø£Ø¨Ù‡Ø§ ÙˆØ®Ù…ÙŠØ³ Ù…Ø´ÙŠØ·","fee":3500}],"freeShippingThreshold":20000}]]}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+19:I[6869,[],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Ø¥ØªÙ…Ø§Ù… Ø§Ù„Ø·Ù„Ø¨ | Ø³ÙÙ…Ø±Ø©"}],["$","meta","1",{"name":"description","content":"Ø£ÙƒÙ…Ù„ Ø¨ÙŠØ§Ù†Ø§Øª Ø§Ù„ØªÙˆØµÙŠÙ„ ÙˆØ£Ø±Ø³Ù„ Ø·Ù„Ø¨Ùƒ Ù…Ù† Ù…Ø­Ù…ØµØ© Ø³ÙÙ…Ø±Ø©. Ø§Ù„Ø¯ÙØ¹ Ø¹Ù†Ø¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù… Ø£Ùˆ Ø¹Ø¨Ø± ÙˆØ§ØªØ³Ø§Ø¨."}],["$","meta","2",{"name":"keywords","content":"Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©,Ù‚Ù‡ÙˆØ© Ø³Ø¹ÙˆØ¯ÙŠØ©,Ø­Ø¨ÙˆØ¨ Ù‚Ù‡ÙˆØ©,Ù…Ø­Ù…ØµØ© Ø³Ù…Ø±Ø©,Ù…ØªØ¬Ø± Ù‚Ù‡ÙˆØ©"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Ø³ÙÙ…Ø±Ø© | Ù…Ø­Ù…ØµØ© Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©"}],["$","meta","5",{"property":"og:description","content":"Ø³ÙÙ…Ø±Ø© Ù…Ø­Ù…ØµØ© Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©: Ø¨Ù†ÙŒ ÙŠÙØ­Ù…Ù‘Øµ Ø¨Ø¯ÙØ¹Ø§Øª ØµØºÙŠØ±Ø© ÙƒÙ„ Ø£Ø³Ø¨ÙˆØ¹ØŒ Ø®Ù„Ø·Ø§Øª Ù‡Ø§Ø¯Ø¦Ø©ØŒ ÙˆØ£Ø¯ÙˆØ§Øª ØªØ­Ø¶ÙŠØ± ØªØµÙ†Ø¹ ÙÙ†Ø¬Ø§Ù†Ùƒ. Ø§Ø·Ù„Ø¨ Ø§Ù„Ø¢Ù† ÙˆØ§Ù„Ø¯ÙØ¹ Ø¹Ù†Ø¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…."}],["$","meta","6",{"property":"og:site_name","content":"Ø³ÙÙ…Ø±Ø©"}],["$","meta","7",{"property":"og:locale","content":"ar_SA"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Ø³ÙÙ…Ø±Ø© | Ù…Ø­Ù…ØµØ© Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©"}],["$","meta","11",{"name":"twitter:description","content":"Ø³ÙÙ…Ø±Ø© Ù…Ø­Ù…ØµØ© Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©: Ø¨Ù†ÙŒ ÙŠÙØ­Ù…Ù‘Øµ Ø¨Ø¯ÙØ¹Ø§Øª ØµØºÙŠØ±Ø© ÙƒÙ„ Ø£Ø³Ø¨ÙˆØ¹ØŒ Ø®Ù„Ø·Ø§Øª Ù‡Ø§Ø¯Ø¦Ø©ØŒ ÙˆØ£Ø¯ÙˆØ§Øª ØªØ­Ø¶ÙŠØ± ØªØµÙ†Ø¹ ÙÙ†Ø¬Ø§Ù†Ùƒ. Ø§Ø·Ù„Ø¨ Ø§Ù„Ø¢Ù† ÙˆØ§Ù„Ø¯ÙØ¹ Ø¹Ù†Ø¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…."}],["$","link","12",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$L19","13",{}]]

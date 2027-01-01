@@ -1,0 +1,15 @@
+6:"$Sreact.fragment"
+7:"ViewportBoundary"
+8:I[484,[],"$7"]
+a:"MetadataBoundary"
+b:I[484,[],"$a"]
+c:"$Sreact.suspense"
+5:[["children",{"s":"__PAGE__"}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"ethiopia-yirgacheffe","s":[]},"c":"$Q5"}]]
+3:[["children",{"s":"product","c":"$Q4"}]]
+2:[["children",{"s":"(store)","c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$6","h",{"children":[null,["$","$L8","GeNFeSKH52h6PHg05HgpQv",{"children":"$L9"}],["$","$Lb","GeNFeSKH52h6PHg05HgpQm",{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$Ld"}]}],null]}]]}],"p":false,"v":null}}}
+9:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+e:I[6869,[],"IconMark"]
+d:[["$","title","0",{"children":"Ø¥Ø«ÙŠÙˆØ¨ÙŠØ§ ÙŠØ±ØºØ§ Ø´ÙŠÙØ§ | Ø³ÙÙ…Ø±Ø©"}],["$","meta","1",{"name":"description","content":"ÙŠØ§Ø³Ù…ÙŠÙ† Â· Ø®ÙˆØ® Â· Ø´Ø§ÙŠ Ø£Ø³ÙˆØ¯ â€” Ù…Ù† Ù…Ø±ØªÙØ¹Ø§Øª ÙŠØ±ØºØ§ Ø´ÙŠÙØ§ØŒ Ø­Ø¨ÙˆØ¨ ØµØºÙŠØ±Ø© ØªÙØ­Ù…Ù‘Øµ ÙØ§ØªØ­Ø© Ù„ØªÙØ¸Ù‡Ø± Ø²Ù‡ÙˆØ±Ù‡Ø§ Ù‚Ø¨Ù„ ÙƒÙ„ Ø´ÙŠØ¡. Ø±Ø´ÙØ© Ø£ÙˆÙ„Ù‰ Ù…Ù†Ø¹Ø´Ø© ÙƒØ§Ù„Ø´Ø§ÙŠØŒ Ø«Ù… Ø­Ù„Ø§ÙˆØ© Ø®ÙˆØ® Ù†Ø§Ø¶Ø¬ ÙˆÙ†Ù‡Ø§ÙŠØ© Ø·ÙˆÙŠÙ„Ø© Ù…Ù† Ø§Ù„ÙŠØ§Ø³Ù…ÙŠÙ†. "}],["$","meta","2",{"name":"keywords","content":"Ù‚Ù‡ÙˆØ© Ù…Ø®ØªØµØ©,Ù‚Ù‡ÙˆØ© Ø³Ø¹ÙˆØ¯ÙŠØ©,Ø­Ø¨ÙˆØ¨ Ù‚Ù‡ÙˆØ©,Ù…Ø­Ù…ØµØ© Ø³Ù…Ø±Ø©,Ù…ØªØ¬Ø± Ù‚Ù‡ÙˆØ©"}],["$","meta","3",{"property":"og:title","content":"Ø¥Ø«ÙŠÙˆØ¨ÙŠØ§ ÙŠØ±ØºØ§ Ø´ÙŠÙØ§"}],["$","meta","4",{"property":"og:description","content":"ÙŠØ§Ø³Ù…ÙŠÙ† Â· Ø®ÙˆØ® Â· Ø´Ø§ÙŠ Ø£Ø³ÙˆØ¯"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Ø¥Ø«ÙŠÙˆØ¨ÙŠØ§ ÙŠØ±ØºØ§ Ø´ÙŠÙØ§"}],["$","meta","8",{"name":"twitter:description","content":"ÙŠØ§Ø³Ù…ÙŠÙ† Â· Ø®ÙˆØ® Â· Ø´Ø§ÙŠ Ø£Ø³ÙˆØ¯"}],["$","link","9",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$Le","10",{}]]

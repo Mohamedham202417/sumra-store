@@ -1,0 +1,27 @@
+4:"$Sreact.fragment"
+5:I[7121,[],""]
+6:I[4581,[],""]
+a:I[484,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[484,[],"$d"]
+10:"MetadataBoundary"
+11:I[484,[],"$10"]
+7:X
+8:[["children",{"s":"__PAGE__","d":{"r":["$","$4","c",{"children":["$L9",null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"checkout","d":{"r":["$","$4","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+2:[["children",{"s":"(store)","h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","api","icon.svg","robots.txt","sitemap.xml"]},"h":0,"d":{"r":null,"p":true,"v":null},"c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","b":"fKxqbGzV4fXI1YuccJgSY","t":{"t":{"s":"","h":16,"d":{"r":null,"p":true,"v":null},"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Le","S6ga7Xqu5kJq4pUpiXvuNv",{"children":"$Lf"}],["$","$L11","S6ga7Xqu5kJq4pUpiXvuNm",{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}]]}],"p":false,"v":null}}}
+13:"static/chunks/8500-9c4c5e05eb282513.js"
+14:"static/chunks/1930-bb1632cb7381dd8b.js"
+15:"static/chunks/6357-b5db1aaa175b1181.js"
+16:"static/chunks/5437-88509eb2490c0882.js"
+17:"static/chunks/app/%5Blocale%5D/(store)/checkout/page-3d96ff9875b50d6c.js"
+18:I[3206,["8500","$13","1930","$14","6357","$15","5437","$16","4931","$17"],"CheckoutForm"]
+7:C
+9:["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"page-head","children":[["$","p",null,{"className":"eyebrow","children":"One last step"}],["$","h1",null,{"className":"page-title","children":"Checkout"}],["$","p",null,{"className":"lead max-w-2xl","children":"Add your delivery details and weâ€™ll bring your order to your door. Pay on delivery or send your order through WhatsApp and confirm with us there."}]]}],["$","$L18",null,{"areas":[{"name":"Ø§Ù„Ø±ÙŠØ§Ø¶","fee":2000},{"name":"Ø¬Ø¯Ø©","fee":2500},{"name":"Ù…ÙƒØ© Ø§Ù„Ù…ÙƒØ±Ù…Ø©","fee":2500},{"name":"Ø§Ù„Ø¯Ù…Ø§Ù… ÙˆØ§Ù„Ø®Ø¨Ø±","fee":3000},{"name":"Ø§Ù„Ù…Ø¯ÙŠÙ†Ø© Ø§Ù„Ù…Ù†ÙˆØ±Ø©","fee":3000},{"name":"Ø£Ø¨Ù‡Ø§ ÙˆØ®Ù…ÙŠØ³ Ù…Ø´ÙŠØ·","fee":3500}],"freeShippingThreshold":20000}]]}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#24131f"}]]
+19:I[6869,[],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Checkout | Sumra"}],["$","meta","1",{"name":"description","content":"Enter delivery details and place your order with Sumra Roastery. Cash on delivery or WhatsApp confirmation."}],["$","meta","2",{"name":"keywords","content":"specialty coffee,Saudi coffee,coffee beans,coffee roastery,Sumra"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Sumra | Small-batch specialty coffee"}],["$","meta","5",{"property":"og:description","content":"Sumra is a specialty coffee roastery in Jeddah. Carefully selected beans, slow weekly batches, and thoughtful brewing tools delivered to your door."}],["$","meta","6",{"property":"og:site_name","content":"Sumra"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Sumra | Small-batch specialty coffee"}],["$","meta","11",{"name":"twitter:description","content":"Sumra is a specialty coffee roastery in Jeddah. Carefully selected beans, slow weekly batches, and thoughtful brewing tools delivered to your door."}],["$","link","12",{"rel":"icon","href":"/icon.svg?0cb2636ab9785814","type":"image/svg+xml","sizes":"any"}],["$","$L19","13",{}]]
